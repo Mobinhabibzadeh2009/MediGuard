@@ -1,0 +1,8 @@
+streamlit
+pyngrok
+python-dotenv
+pandas
+numpy
+xgboost
+scikit-learn
+joblib
